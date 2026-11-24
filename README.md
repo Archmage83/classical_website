@@ -75,6 +75,7 @@
 [低端影视](https://ddys.la/) <br>
 [共青春](https://gqc.ink/) <br>
 [SeedHub](https://www.seedhub.cc/) <br>
+[海洋影视](https://www.haiyangyingshi.com/) <br>
 
 ---
 
