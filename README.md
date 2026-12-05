@@ -226,6 +226,13 @@
 
 ---
 
+### 在线游戏网站
+
+[SunnyGame](https://ranxin.icu/)<br>
+[80后经典游戏网](https://wgame80.com/)<br>
+
+---
+
 ### 其他类
 
 [树洞网](https://dashudong.com/)<br>
